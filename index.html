@@ -4,8 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Xgo Abuse IP Checker v100.0 — demo only. Checks TEST-NET documentation IPs only. No live abuse database, no real reports sent.">
-<title>Xgo Abuse IP Checker v100.0 — Demo</title>
+<meta name="description" content="Xgo Abuse IP Checker v1000.0 — demo only. Checks TEST-NET documentation IPs only. No live abuse database, no real reports sent.">
+<title>Xgo Abuse IP Checker v1000.0 — Demo</title>
 <style>
 :root{--bg:#0d1117;--surface:#161b22;--surface2:#1f2630;--text:#e6edf3;--muted:#8b949e;--border:#30363d;--accent:#00e5ff;--green:#3fb950;--orange:#d29922;--red:#f85149;--blue:#58a6ff}
 html[data-theme="light"]{--bg:#f6f8fa;--surface:#ffffff;--surface2:#eef1f4;--text:#1f2328;--muted:#656d76;--border:#d0d7de;--accent:#0969da;--green:#1a7f37;--orange:#9a6700;--red:#cf222e;--blue:#0969da}
@@ -91,13 +91,32 @@ ul.tight li{margin:4px 0}
 }
 @media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 </style>
+<style id="xgo-spec-style">
+/* Xgo new specifications v1000.0 (28 Dec 2026): left icon rail, phone-first, no overflow */
+html{overflow-x:hidden}
+body{padding-left:56px !important}
+img,canvas,video,iframe,svg{max-width:100%}
+input,select,textarea,button{max-width:100%}
+.xgo-rail{position:fixed;left:0;top:0;bottom:0;width:52px;z-index:9999;display:flex;flex-direction:column;gap:6px;align-items:center;padding:10px 4px;overflow-y:auto;overflow-x:hidden;background:#070d18;border-right:1px solid #1e3a5f;box-sizing:border-box;scrollbar-width:thin}
+.xgo-rail button{flex:0 0 auto;width:42px;height:42px;border-radius:10px;border:1px solid #1e3a5f;background:#0b1626;color:#7dd3fc;font-size:17px;line-height:1;cursor:pointer;padding:0}
+.xgo-rail button:hover,.xgo-rail button:focus-visible{background:#12325a;color:#fff;outline:2px solid #38bdf8;outline-offset:1px}
+.xgo-ver{display:inline-block;vertical-align:middle;margin-left:8px;padding:2px 9px;border-radius:999px;background:#0b2a4a;color:#7dd3fc;border:1px solid #1e5a8a;font-size:12px;font-weight:700;letter-spacing:.04em}
+.xgo-spec-help{box-sizing:border-box;width:calc(100% - 24px);max-width:960px;margin:18px auto;padding:16px 18px;background:#0b1220;color:#e2e8f0;border:1px solid #1e3a5f;border-radius:14px;line-height:1.55;font-size:15px;text-align:left}
+.xgo-spec-help h2{margin:0 0 8px;font-size:19px;color:#fff}
+.xgo-spec-help h3{margin:14px 0 6px;font-size:15px;color:#7dd3fc}
+.xgo-spec-help ol{margin:6px 0;padding-left:22px}
+.xgo-spec-help p{margin:6px 0}
+pre{overflow-x:auto;max-width:100%}
+.table-wrap{overflow-x:auto;max-width:100%}
+@media print{.xgo-rail,.xgo-spec-help{display:none !important}body{padding-left:0 !important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to checker</a>
 <header>
   <div>
-    <h1><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true" style="vertical-align:-4px"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg> <span>Xgo</span> Abuse IP Checker</h1>
-    <p>Demo checker for documentation IPs only — v100.0</p>
+    <h1><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="2" aria-hidden="true" style="vertical-align:-4px"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M9 12l2 2 4-4"/></svg> <span>Xgo</span> Abuse IP Checker</h1><span class="xgo-ver">v1000.0</span>
+    <p>Demo checker for documentation IPs only — v1000.0</p>
   </div>
   <div>
     <span class="badge">DEMO DATA ONLY</span>
@@ -237,7 +256,7 @@ ul.tight li{margin:4px 0}
       <li>Demo reports never leave your browser.</li>
     </ul>
   </section>
-  <p class="muted" style="text-align:center">Xgo Abuse IP Checker v100.0 — demo only, TEST-NET IPs only, no live abuse database, no real reports sent, no real blocking.</p>
+  <p class="muted" style="text-align:center">Xgo Abuse IP Checker v1000.0 — demo only, TEST-NET IPs only, no live abuse database, no real reports sent, no real blocking.</p>
 </main>
 <script>
 var DATASET = [
@@ -484,5 +503,60 @@ logDemo('Demo checker ready \u2014 12 demo IPs, no live database.');
 renderKnown(); renderFeed(); renderStats(); renderHistory();
 </script>
 <footer class="xgo-copyright" style="text-align:center;font-size:12px;opacity:.7;padding:12px;">© 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.</footer>
+
+<nav class="xgo-rail" aria-label="Xgo Abuse IP Checker sections">
+  <button type="button" data-xgo-target="top" title="Top" aria-label="Scroll to top">⌂</button>
+  <button type="button" data-xgo-target="0" title="Demo at a glance" aria-label="Go to section: Demo at a glance">▦</button>
+  <button type="button" data-xgo-target="1" title="Check an IP Address, Domain, Subnet or ASN" aria-label="Go to section: Check an IP Address, Domain, Subnet or ASN">◉</button>
+  <button type="button" data-xgo-target="2" title="Result" aria-label="Go to section: Result">☰</button>
+  <button type="button" data-xgo-target="3" title="Bulk check (up to 5)" aria-label="Go to section: Bulk check (up to 5)">▤</button>
+  <button type="button" data-xgo-target="4" title="Report an abusive IP" aria-label="Go to section: Report an abusive IP">⬢</button>
+  <button type="button" data-xgo-target="5" title="Recent reports" aria-label="Go to section: Recent reports">✦</button>
+  <button type="button" data-xgo-target="6" title="Recent checks" aria-label="Go to section: Recent checks">⬣</button>
+  <button type="button" data-xgo-target="help" title="Help, limits and privacy" aria-label="Go to help, limits and privacy">?</button>
+</nav>
+<section class="xgo-spec-help" id="xgo-help" aria-label="Help, honest limits and privacy">
+  <h2>Xgo Abuse IP Checker <span class="xgo-ver">v1000.0</span></h2>
+  <p>Use the icon rail on the left to jump between sections on your phone — every button works. This is a separate, single-purpose Xgo package.</p>
+  <h3>How to use</h3>
+  <ol>
+    <li>Enter a TEST-NET IP, .test domain, TEST-NET subnet or documentation ASN and tap Check.</li>
+    <li>Read the demo score, its breakdown and the demo report history for that entry.</li>
+    <li>Use Bulk check for up to 5 demo entries at once, or filter/sort the Known IPs list.</li>
+    <li>Copy or download the demo result JSON/CSV if you want to keep it.</li>
+  </ol>
+  <h3>Honest limits</h3>
+  <p>Demo data only: it checks documentation (TEST-NET) addresses against a built-in demo dataset. No live abuse database, no live lookup, no blocking, and no real reports are sent. A clean result here does not mean a real IP is safe.</p>
+  <h3>Local &amp; privacy</h3>
+  <p>Local only: checks, demo reports and history stay in this browser (localStorage). Nothing is sent anywhere; real IPs/domains/ASNs are refused.</p>
+  <p>© Joel Garland / Xgo — All Rights Reserved. Ask first / open an issue before coding; pull requests only, at least one approval, and moelzy merges.</p>
+</section>
+
+<script>
+/* Xgo v1000.0 left icon rail: every button scrolls to top, a section, or help */
+(function(){
+  function go(el){
+    if(!el){try{window.scrollTo({top:0,behavior:'smooth'});}catch(e){window.scrollTo(0,0);}return;}
+    var panel=el.closest?el.closest('[id^="panel-"],[id^="tab-"]'):null;
+    if(panel){
+      var key=panel.id.replace(/^(panel|tab)-/,'');
+      var tab=document.querySelector('[data-tab="'+key+'"]')||document.getElementById('tab'+key.charAt(0).toUpperCase()+key.slice(1));
+      if(tab&&el.offsetParent===null){try{tab.click();}catch(e){}}
+    }
+    if(el.offsetParent===null){var vis=heads.filter(function(h){return h.offsetParent!==null;})[0];if(vis&&vis!==el)el=vis;}
+    try{el.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){try{el.scrollIntoView();}catch(e2){}}
+  }
+  var heads=Array.prototype.slice.call(document.querySelectorAll('h2')).filter(function(h){return !h.closest('#xgo-help');});
+  document.querySelectorAll('.xgo-rail button[data-xgo-target]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var t=btn.getAttribute('data-xgo-target');
+      if(t==='top'){go(null);}
+      else if(t==='help'){go(document.getElementById('xgo-help'));}
+      else{go(heads[parseInt(t,10)]||null);}
+    });
+  });
+})();
+</script>
+
 </body>
 </html>

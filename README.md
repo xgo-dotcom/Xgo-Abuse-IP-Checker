@@ -1,4 +1,4 @@
-# Xgo Abuse IP Checker — Demo — v100.0
+# Xgo Abuse IP Checker — Demo — v1000.0
 
 An original Xgo demo checker — no third-party abuse-database branding, logos, or text copied.
 
@@ -89,3 +89,38 @@ Not published to GitHub, Google Drive or Gumroad. Not merged with any other app.
 ## Contribute
 
 Want to help add to this project? See [CONTRIBUTING.md](CONTRIBUTING.md). Contributions are welcome via pull request and are licensed to Joel Garland / Xgo — see CONTRIBUTING.md for details.
+
+## New specifications upgrade — v1000.0 (28 Dec 2026)
+
+Upgraded locally to the Xgo new specifications: version label **v1000.0** shown in the app, a left-hand scrolling icon rail (every button scrolls to the top, a section, or the help/limits section), phone-first responsive layout with no horizontal overflow at 390px, dark terminal professional design, and honest demo/starter limits stated in-app and here. This package stays separate and single-purpose.
+
+### How to use
+
+Open `index.html` in a browser (phone or desktop) — no build step.
+
+1. Enter a TEST-NET IP, .test domain, TEST-NET subnet or documentation ASN and tap Check.
+2. Read the demo score, its breakdown and the demo report history for that entry.
+3. Use Bulk check for up to 5 demo entries at once, or filter/sort the Known IPs list.
+4. Copy or download the demo result JSON/CSV if you want to keep it.
+
+### Honest limits
+
+Demo data only: it checks documentation (TEST-NET) addresses against a built-in demo dataset. No live abuse database, no live lookup, no blocking, and no real reports are sent. A clean result here does not mean a real IP is safe.
+
+### Local & privacy
+
+Local only: checks, demo reports and history stay in this browser (localStorage). Nothing is sent anywhere; real IPs/domains/ASNs are refused.
+
+### Guide & promo
+
+Step-by-step guide picture: `guide.png`. Promo video: `promo.mp4`. Both are referenced for the GitHub package where they exist; they are not added by this local upgrade.
+
+### Tests
+
+Run `node test.js` (Node with jsdom available). All checks must pass with 0 JS errors before this package is called upgraded.
+
+### Permission rules & licence
+
+Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Gumroad needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
+
+© Joel Garland / Xgo — All Rights Reserved. Do not copy, redistribute or use commercially without permission.
