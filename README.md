@@ -73,15 +73,17 @@ An original Xgo demo checker — no third-party abuse-database branding, logos, 
 - `index.html` — the whole app, single file, works offline in a browser
 - `README.md` — this file
 
+Also included in this package: `.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `404.html` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `CODEOWNERS` · `CODE_OF_CONDUCT.md` · `CONTRIBUTING.md` · `LICENSE` · `PRIVACY.md` · `SECURITY.md` · `SUPPORT.md` · `test.js` — support, privacy, security, licence and GitHub permission files where shown. Ask first / pull request only / only moelzy merges; never send passwords, card details or codes.
+
 ## Testing
 
 v100.0 re-test, 13 Dec 2026: `node --check` pass on the extracted script; jsdom **28/28 pass** (jsdom 31.0.1, from `~/workspace/test-v130/node_modules/jsdom`) — page loads with v100.0 title/footer and no third-party branding, demo log seeded with 2 entries and labelled "Demo log · simulated entries only", stats 12 IPs / 4 High / 213 reports, all 12 known IPs TEST-NET only, check for `203.0.113.45` returns score 92 High with a 3-row breakdown, clean `203.0.113.12` returns 0 Low, real IPs `8.8.8.8` / `45.33.32.156`, real domain `example.com`, real ASN `AS15169` and non-TEST-NET subnet `10.0.0.0/24` are all refused with a TEST-NET explanation, `.test` domain and doc ASN `AS64497` lookups work, subnet `203.0.113.0/24` matches 4 with an average score, no-match `203.0.113.250` is logged, bulk check works and caps at 5, demo report saves in-browser only and a real-IP report is rejected, known filter/sort and row click work, Demo API tab works, theme toggle flips, persists and keeps its icon, check history records and clears, export/copy buttons do not throw, Clear log and Clear my reports work, and the 375px CSS check passes (600px media query, horizontal-scroll table wrappers, no fixed 400–999px widths).
 
 v1.3 re-test, 13 Dec 2026: `node --check` pass; jsdom 12/12 pass — page loads, demo log seeded with 2 entries and labelled "Demo log · simulated entries only", check for `203.0.113.45` returns score 92 and is logged, no-match check is logged, demo report saves in-browser only and is logged, known-row click, Demo API tab and theme toggle work, Clear log works.
 
-Suggested price if listed on Gumroad: US$19. Suggested GitHub repo (private, after approval): `Xgo-Abuse-IP-Checker`.
+Subscription: A$20/month via the official Stripe checkout in this package.
 
-Not published to GitHub, Google Drive or Gumroad. Not merged with any other app.
+Status (30 Dec 2026): part of the Xgo catalogue on GitHub (ask-first, permission-only; only moelzy merges). Subscription-only via Xgo Premium A$20/month at the official Stripe checkout in this package — no one-off sale. Local upgrades batch for moelzy's approval before pushing. Not merged with any other app.
 
 ---
 © 2026 Joel Garland / Xgo — All rights reserved. Do not copy, redistribute or use commercially without permission.
@@ -121,6 +123,30 @@ Run `node test.js` (Node with jsdom available). All checks must pass with 0 JS e
 
 ### Permission rules & licence
 
-Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Gumroad needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
+Ask first / open an issue before coding. Pull requests only, at least one approval, and moelzy merges. Publishing to GitHub/Stripe/PayPal needs moelzy's approval, in batches, with live links sent per section — do not push, delete, merge, or change visibility/licences without that approval.
 
 © Joel Garland / Xgo — All Rights Reserved. Do not copy, redistribute or use commercially without permission.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+## Add to your phone Home Screen
+
+Open this package's `index.html` in your phone browser, then use **Add to Home Screen** (iPhone Safari: Share button; Android Chrome: browser menu) to keep an Xgo shortcut with the rest of your apps. This is a browser shortcut, not an App Store or Google Play install: it opens the same page, needs the file or hosted page to stay where it is, and does not change the honest demo/starter limits above. It never asks for your password, card details or one-time codes.
+
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Abuse IP Checker uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `index.html`. Image: AI-generated realistic picture — not a photograph. Honest limits: An original Xgo demo checker — no third-party abuse-database branding, logos, or text copied.
